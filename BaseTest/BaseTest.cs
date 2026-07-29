@@ -2,10 +2,10 @@
 using Microsoft.Playwright.NUnit;
 using NUnit.Framework;
 using System.Diagnostics;
-using VyneSDETTakeHome.DataBase;
+using SwagLabs.DataBase;
 
 
-namespace VyneSDETTakeHome.TestMethods
+namespace SwagLabs.TestMethods
 {
 
    /// <summary>

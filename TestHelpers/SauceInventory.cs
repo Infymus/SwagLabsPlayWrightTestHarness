@@ -1,6 +1,6 @@
 ﻿using Microsoft.Playwright;
 
-namespace VyneSDETTakeHome.TestHelpers
+namespace SwagLabs.TestHelpers
 {
    public class InventoryPage
    {

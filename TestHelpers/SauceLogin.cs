@@ -1,7 +1,7 @@
 ﻿using Microsoft.Playwright;
-using VyneSDETTakeHome.TestMethods;
+using SwagLabs.TestMethods;
 
-namespace VyneSDETTakeHome.TestHelpers
+namespace SwagLabs.TestHelpers
 {
    public class SauceLogin : BaseTest
    {

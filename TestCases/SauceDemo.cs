@@ -1,10 +1,10 @@
 ﻿using Microsoft.VisualStudio.TestPlatform.ObjectModel;
 using NUnit.Framework;
-using VyneSDETTakeHome.TestHelpers;
-using VyneSDETTakeHome.TestMethods;
-using static VyneSDETTakeHome.TestHelpers.SauceLogin;
+using SwagLabs.TestHelpers;
+using SwagLabs.TestMethods;
+using static SwagLabs.TestHelpers.SauceLogin;
 
-namespace VyneSDETTakeHome.TestCases
+namespace SwagLabs.TestCases
 {
    /// <summary>
    /// This tests the UI webpage using Playwright against saucedemo.com
